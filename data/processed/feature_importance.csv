@@ -1,0 +1,46 @@
+Feature,Importance
+cat__Contract_Month-to-month,0.19407621206675532
+num__tenure,0.11244633476259856
+cat__Contract_Two year,0.09751305131663685
+cat__OnlineSecurity_No,0.09512776331477273
+cat__TechSupport_No,0.0759856837698539
+cat__InternetService_Fiber optic,0.0649596031856955
+num__TotalCharges,0.05654893904647117
+cat__PaymentMethod_Electronic check,0.039404321271118536
+num__MonthlyCharges,0.0282501209656487
+cat__InternetService_DSL,0.021027382750152493
+cat__Contract_One year,0.02080665986088588
+cat__OnlineBackup_No,0.018708973805754595
+cat__StreamingMovies_No internet service,0.018531656703106882
+cat__InternetService_No,0.016421984997340055
+cat__OnlineSecurity_Yes,0.013486834932305746
+cat__OnlineSecurity_No internet service,0.013165446655052253
+cat__TechSupport_Yes,0.01126062624498479
+cat__DeviceProtection_No,0.010891394657684874
+cat__TechSupport_No internet service,0.010453237099000909
+cat__StreamingTV_No internet service,0.009695060736358514
+cat__OnlineBackup_No internet service,0.008902354248286422
+cat__DeviceProtection_No internet service,0.008292244704347274
+cat__PaperlessBilling_Yes,0.0065259213063745035
+cat__PaperlessBilling_No,0.0062118174201748096
+cat__OnlineBackup_Yes,0.003806072856181373
+cat__PaymentMethod_Credit card (automatic),0.0034339427057373893
+cat__StreamingMovies_Yes,0.002983047685962599
+cat__StreamingTV_Yes,0.00259859212017262
+cat__PaymentMethod_Bank transfer (automatic),0.002535331029502222
+cat__Dependents_No,0.0024994044929986243
+cat__StreamingMovies_No,0.002396420930757017
+cat__Dependents_Yes,0.0023440734524442165
+cat__Partner_Yes,0.002339086225360379
+cat__Partner_No,0.0022565561675402315
+num__SeniorCitizen,0.0018196146574438032
+cat__MultipleLines_Yes,0.001780054065541501
+cat__DeviceProtection_Yes,0.0017605379597579551
+cat__PaymentMethod_Mailed check,0.0015689604146398748
+cat__StreamingTV_No,0.0014537051142741858
+cat__MultipleLines_No phone service,0.00113430060631356
+cat__MultipleLines_No,0.001021809208618513
+cat__gender_Female,0.0009363249518750785
+cat__gender_Male,0.0009131364163019255
+cat__PhoneService_Yes,0.0008865876987270793
+cat__PhoneService_No,0.0008388154184886102
